@@ -24,11 +24,11 @@ jobs:
           script: |
             cd /home/ubuntu
 
-            if [ ! -d "app-deploy-github-actions" ]; then
+            if [ ! -d "node-app-deploy-github-actions" ]; then
               git clone https://github.com/shobhitsharma12/node-app-deploy-github-actions.git
             fi
 
-            cd app-deploy-github-actions
+            cd node-app-deploy-github-actions
 
             git pull origin main
 
